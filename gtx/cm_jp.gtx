@@ -6518,7 +6518,7 @@ Princess|common_param_05^Lv|common_param_06^技能|common_param_07^技能Lv|comm
 <size=20>「{0}」</size>。
 确定要进行工作吗？|common_check_no_get_event_pt_pu_msg_01^现在正在举办活动
 <size=20>「{0}」</size>。
-确定要进行LIVE吗？|common_check_no_get_event_pt_pu_msg_02^此活动不再提示|common_check_no_get_event_pt_pu_msg_03^このままお仕事を行った場合、イベントptを獲得することはできません|common_check_no_get_event_pt_pu_msg_04^このままライブを行った場合、イベントptを獲得することはできません|common_check_no_get_event_pt_pu_msg_05^存在中断的宣传活动或举办中的舞台
+确定要进行LIVE吗？|common_check_no_get_event_pt_pu_msg_02^此活动不再提示|common_check_no_get_event_pt_pu_msg_03^イベントptおよびエンブレムを獲得することはできません|common_check_no_get_event_pt_pu_msg_04^イベントptおよびエンブレムを獲得することはできません|common_check_no_get_event_pt_pu_msg_05^存在中断的宣传活动或举办中的舞台
 将移动到活动专题页|common_check_no_get_event_pt_pu_msg_06^存在公演中的歌单
 将移动到活动专题页|common_check_no_get_event_pt_pu_msg_07^存在中断的宣传活动或优雅舞台
 将移动到活动专题页|common_check_no_get_event_pt_pu_btn_00^前往活动|common_song_download_pu_title^下载|common_song_download_pu_msg^将要下载歌曲|common_result_idol_bonus_msg_00^<size=14>×</size><size=16>{0:#.##}</size>|common_getitem_pu_msg_0^获得了以下的道具|common_getitem_pu_msg_1^解锁了以下的歌曲|common_getitem_pu_msg_2^获得了以下的服装|common_getitem_pu_msg_3^获得了以下的称号|common_getitem_pu_msg_4^以下的道具已经直接发放到库存|common_getitem_pu_msg_5^以下的道具已经以礼物形式发放|common_getitem_pu_msg_6^领取了以下的卡片|common_getitem_pu_msg_7^以下的卡片已经以礼物形式发放|common_getitem_pu_msg_8^获得了以下的卡片|common_getitem_pu_msg_99^获得了以下的报酬|common_getitem_pu_item_warning_0^超出持有上限的部分已被丢弃|common_getitem_pu_warning_0^获得的道具可以从礼物中领取|common_getitem_pu_warning_1^道具将直接发放|common_getitem_pu_warning_2^服装将直接发放|common_getitem_pu_warning_3^已经以礼物形式发放|common_getitem_pu_warning_4^已直接发放|common_getitem_pu_warning_5^卡片已直接发放|common_costume_icon_possesion^<size=14>×</size>{0}|common_defalut_p_call_text^{0}P|common_costume_exchange_confirm_pu_title^服装交换确认|common_costume_exchange_confirm_pu_msg^将要交换下面的服装。
@@ -6870,19 +6870,20 @@ LIVE准备界面点击「推荐」按钮会自动将生日的课题曲
 培育到SSR+后还可获得「梦之序曲+」！|tutorial_info101_01_title^培育4周年纪念卡片吧！|tutorial_info101_01^异色绽放与1st、2nd、3rd卡片内容相同
 将任意一个培育至☆3即可解锁|tutorial_info101_02_title^获得训练pt吧|tutorial_info101_02^培育需要消耗可通过LIVE和工作获得的训练pt|tutorial_info101_03_title^获得训练pt吧|tutorial_info101_03^有各种训练任务！
 达成后即可获得较多的训练pt哦！|tutorial_info101_04_title^关于觉醒任务|tutorial_info101_04^要先达成觉醒任务才能将卡片培育至SSR+|tutorial_info101_05_title^完成训练的话？|tutorial_info101_05^会收到偶像发来的消息作为回礼哦♪|tutorial_info101_06_title^获得未持有的4周年纪念卡片♪|tutorial_info101_06^每次将4th卡片培育至☆1，兑换次数就会增加1次！|tutorial_info101_07_title^获得未持有的4周年纪念卡片♪|tutorial_info101_07^此外，只要持有任何一张4th卡片，
-登录游戏即可让兑换次数增加1次！|tutorial_info103_00_title^X-STREAM VOL.1パスについて|tutorial_info103_00^期間中にX-STREAM VOL.1ポイントを集めて
-X-STREAM VOL.1パスの報酬を獲得しよう！|tutorial_info103_01_title^X-STREAM VOL.1ポイントについて|tutorial_info103_01^ライブやお仕事で「元気」を消費すると
-X-STREAM VOL.1ポイントを集めることができます|tutorial_info103_02_title^X-STREAM VOL.1チケットについて|tutorial_info103_02^ショップ内で購入できるX-STREAM VOL.1チケットを使用する
-ことでX-STREAM VOL.1パスの追加報酬を解放できます|tutorial_info103_03_title^X-STREAM VOL.1チケットについて|tutorial_info103_03^X-STREAM VOL.1チケット1枚で
-1グループ分のプレミアム報酬とメールを解放できます|tutorial_info103_04_title^X-STREAM VOL.1チケットについて|tutorial_info103_04^解锁高级报酬后，将能获得已满足获得条件的所有报酬|tutorial_info103_05_title^关于特别报酬|tutorial_info103_05^在获得所有报酬后，每获得500点数就能获得特别报酬
+登录游戏即可让兑换次数增加1次！|tutorial_info103_00_title^X-STREAM VOL.2パスについて|tutorial_info103_00^期間中にX-STREAM VOL.2ポイントを集めて
+X-STREAM VOL.2パスの報酬を獲得しよう！|tutorial_info103_01_title^X-STREAM VOL.2ポイントについて|tutorial_info103_01^ライブやお仕事で「元気」を消費すると
+X-STREAM VOL.2ポイントを集めることができます|tutorial_info103_02_title^X-STREAM VOL.2チケットについて|tutorial_info103_02^ショップ内で購入できるX-STREAM VOL.2チケットを使用する
+ことでX-STREAM VOL.2パスの追加報酬を解放できます|tutorial_info103_03_title^X-STREAM VOL.2チケットについて|tutorial_info103_03^X-STREAM VOL.2チケット1枚で
+1グループ分のプレミアム報酬とメールを解放できます|tutorial_info103_04_title^X-STREAM VOL.2チケットについて|tutorial_info103_04^解锁高级报酬后，将能获得已满足获得条件的所有报酬|tutorial_info103_05_title^关于特别报酬|tutorial_info103_05^在获得所有报酬后，每获得500点数就能获得特别报酬
 获得上限为35000点数|tutorial_info103_06_title^关于服装交换|tutorial_info103_06^X-STREAMパス共通衣装引換券はX-STREAMシリーズの
-お好きなプレミアムパス特典衣装と交換できます|tutorial_info93_03_title^称号|tutorial_info93_03^完成仅在生日当天出现的期间限定任务就能获得称号！|tutorial_info104_00_title^关于偶像板|tutorial_info104_00^游戏为所有活动成员都准备了偶像板，
-可以在各个面板中获得报酬！
-※活动排名奖励卡偶像的服装无法通过偶像板获得|tutorial_info104_01_title^運命のエンブレムについて|tutorial_info104_01^イベントライブをプレイして運命のエンブレムを獲得！
+お好きなプレミアムパス特典衣装と交換できます|tutorial_info93_03_title^称号|tutorial_info93_03^完成仅在生日当天出现的期间限定任务就能获得称号！|tutorial_info104_00_title^关于偶像板|tutorial_info104_00^イベントメンバー全員分のアイドルボードが用意されており、
+それぞれのボードで報酬を獲得できます！
+※三浦あずさの衣装はアイドルボードでは入手できません|tutorial_info104_01_title^ギャラクシーエンブレムについて|tutorial_info104_01^イベントライブをプレイしてギャラクシーエンブレムを獲得！
 獲得したエンブレムでアイドルボードのマスを解放しよう！
 所持しているエンブレム分マスを一括で解放できる
 「エンブレム一括使用」もご活用ください♪|tutorial_info104_02_title^关于获得倍率UP加成|tutorial_info104_02^エンブレムの消費数に応じてイベントptとエンブレムの獲得倍率アップ！
-累積イベントpt報酬やエンブレムを効率よく獲得しよう！|tutorial_info104_03_title^关于个人剧情|tutorial_info104_03^在偶像板中累计解锁5格后就能观看对应的「个人剧情」|tutorial_info104_04_title^关于团队剧情|tutorial_info104_04^解锁团队剧情中登场的所有偶像的「团队剧情」格子后，
+累積イベントpt報酬やエンブレムを効率よく獲得しよう！|tutorial_info104_03_title^グループコミュについて|tutorial_info104_03^グループコミュに登場するアイドル全員の「グループコミュ」マスを
+解放すると、アイドルたちのグループの様子を見ることができます！|tutorial_info104_04_title^关于团队剧情|tutorial_info104_04^解锁团队剧情中登场的所有偶像的「团队剧情」格子后，
 就能查看偶像们的团队的样子！|tutorial_info104_05_title^关于区域剧情|tutorial_info104_05^解锁区域剧情中登场的所有偶像的「区域剧情」格子后，
 就能观看偶像们在巡演各地的样子！|tutorial_info104_06_title^关于可选择的歌曲|tutorial_info104_06^歌单可以选择的歌曲包括季度歌曲以及季度中登场的偶像们的
 部分相关歌曲！
@@ -7277,13 +7278,13 @@ BOT粉丝数也会直接增加100人|tutorial_info161_04_title^「他のチー�
 要从最开始重新游玩LIVE吗？
 ※将不会消耗体力、LIVE券、资金等
 ※如果运行不稳定，建议使用2D模式进行游玩|title_live_restart_02_b^ライブを再開せず、劇場へ移動します
-ここでライブを再開しなかった場合、あとからライブを再開することはできません
+ここでライブを再開しなかった場合、あとからライブやセットリストを再開することはできません
 (消費した元気やライブチケット、マニーなども回復されません)
 
 本当によろしいですか？|title_live_restart_04_1_2_600^恢复LIVE失败
 将前往剧场|title_live_restart_05_1_2_600^データが24時間以内のものでないため
 ライブに復帰できませんでした
-劇場へ移動します|title_job_restart_04_1_2_600^恢复工作失败
+イベントのセットリストを破棄して劇場へ移動します|title_job_restart_04_1_2_600^恢复工作失败
 将前往剧场|title_job_restart_05_a^工作恢复出错|title_job_restart_05_b^由于超出期限，恢复工作失败
 将前往剧场|title_job_restart_10_a^恢复工作出错|title_job_restart_10_b^未在本设备上找到中断的数据，因此无法恢复工作
 若在账号继承前的设备等中断了工作，请在该设备恢复工作并完成后再登录
@@ -7296,7 +7297,7 @@ BOT粉丝数也会直接增加100人|tutorial_info161_04_title^「他のチー�
 标题界面|title_live_restart_07^游戏在LIVE途中被关闭
 要从中途恢复LIVE吗？
 ※将不会消耗体力、LIVE券、资金等|title_live_restart_08^ライブを再開せず、劇場へ移動します
-ここでライブを再開しなかった場合、あとからライブを再開することはできません
+ここでライブを再開しなかった場合、あとからライブやセットリストを再開することはできません
 (消費した元気やライブチケット、マニーなども回復されません)
 
 本当によろしいですか？|title_termsofservice_pu_msg01_1^使用条款已更新，
@@ -8135,7 +8136,9 @@ ALLSTARS|live_unit_slt_rcm_pop_mode_msg_0^恢复默认状态|live_unit_slt_rcm_p
 跟随节拍进行点击|live_timing_adjust_02^跳过|live_timing_adjust_03^开始|live_timing_adjust_10^调整确认|live_timing_adjust_11^要重新调整吗？|live_timing_adjust_12^<color=#FF0098>之后也可以进行调整</color>|live_timing_adjust_20^延迟调整结果|live_timing_adjust_21^<color=#FF0098>{0}</color>|live_timing_adjust_22^音符的判定延迟如下
 可以在「测试游玩」中确认当前延迟|live_timing_adjust_23^测试游玩|live_timing_adjust_24^重置为0|live_timing_adjust_25^重新调整|live_timing_adjust_26^应用|live_timing_adjust_30^确认|live_timing_adjust_31^要放弃延迟调整吗？
 <color=#FF0098>点击取消后需要重新开始延迟调整</color>|live_timing_adjust_40^确认|live_timing_adjust_41^将应用变更并结束延迟调整
-<color=#FF0098>点击取消后需要重新开始延迟调整</color>|live_play_popup_btn_00^继续|live_play_popup_btn_01^放弃|live_play_popup_btn_02^切换为2D继续|live_play_popup_msg_00^本当にやめますか？|live_play_popup_msg_00_mv^确定要放弃吗？|live_play_popup_msg_01^存在中断的数据。要恢复吗？
+<color=#FF0098>点击取消后需要重新开始延迟调整</color>|live_play_popup_btn_00^继续|live_play_popup_btn_01^放弃|live_play_popup_btn_02^切换为2D继续|live_play_popup_msg_00^本当にやめますか？
+イベントを進行していた場合、進行中のセットリストが破棄されます
+ライブ中断後24時間経過時も同様になりますのでご注意ください|live_play_popup_msg_00_mv^确定要放弃吗？|live_play_popup_msg_01^存在中断的数据。要恢复吗？
 帧数不稳定时，推荐切换为2D进行游玩|live_play_popup_title_00^暂停|live_play_popup_msg_10^要使用{0}个百万宝石回复全部生命值吗？|live_play_popup_msg_11^百万宝石不足
 要在商店购买吗？|live_play_popup_msg_12^百万宝石不足
 要在商店购买吗？
@@ -8168,10 +8171,10 @@ LIVE再演的连续进行已终止|live_result_replay_live_confirm_title^LIVE再
 <color=#FF0098FF>{0}</color> 以上|live_sr_popup_dtl_02^<color=#FF0098FF>{0}</color> COMBO
 达成|live_sr_popup_dtl_03^<color=#FF0098FF>{0}</color> 次以上
 CLEAR|live_sr_popup_dtl_04^SCORE <color=#FF0098FF>{0}</color> 以上|live_sr_popup_dtl_05^<color=#FF0098FF>{0}</color> COMBO 达成|live_sr_popup_dtl_06^<color=#FF0098FF>{0}</color> 次以上 CLEAR|live_sr_popup_dtl_07^获得道具|live_sr_popup_dtl_08^<color=#FF0098>{0}</color> {1}|live_ranking_01^1st|live_ranking_02^2nd|live_ranking_03^3rd|live_ranking_04^第{0}名|live_ranking_title^<color=#FF0098FF>{0}</color>歌曲排名|live_ranking_10^排名功能将于日后解锁|live_unit_limit_song_retale_text^本歌曲的LIVE将使用专用服装|live_multimission_pu_title^生日的偶像选择|live_multimission_pu_item_header^生日任务|live_multimission_pu_item_state_1^<color=#FF0098FF>已达成</color>|live_multimission_pu_item_state_2^<color=#757BABFF>未达成</color>|live_multimission_pu_item_description^将{0}编入CENTER
-游玩「{1}」|live_multimission_pu_item_button_text^前往课题曲|live_multimission_pu_today_nondisplay_text^今天不再显示|live_eventlastsong_pu_title^关于活动歌曲|live_eventlastsong_pu_msg00^本楽曲は「765PRO ALLSTARS」による13人歌唱の楽曲です
-イベント登場編成、もしくはライブに登場するアイドル13人を
-「765PRO ALLSTARS」のメンバーで編成すると、Last楽曲前に
-特別な演出が再生されます！|live_eventlastsong_pu_wng00^在初始状态下，本歌曲的编队由偶像的N卡片组成。
+游玩「{1}」|live_multimission_pu_item_button_text^前往课题曲|live_multimission_pu_today_nondisplay_text^今天不再显示|live_eventlastsong_pu_title^关于活动歌曲|live_eventlastsong_pu_msg00^本楽曲は7人歌唱の楽曲です！
+さらにステージ登場編成およびユニット編成のメンバーを
+オリジナルメンバー7人で編成すると楽曲前に「円陣演出」が
+再生されます！|live_eventlastsong_pu_wng00^在初始状态下，本歌曲的编队由偶像的N卡片组成。
 如果想在开始LIVE之前更改编队，请点击「启用自动编成」按钮。|live_eventlastsong_pu_btn00^打开自动编成|live_stageunitselect_title^活动LIVE舞台登场编成|live_stageunitselect_toggle0^不启用设置|live_stageunitselect_toggle1^启用设置|live_stageunitselect_tab0^5人|live_stageunitselect_tab2^13人|live_stageunitselect_20toggle_front^团队A(13人)|live_stageunitselect_20toggle_back^团队B(7人)|live_stageunitselect_button00^一键切换服装|live_stageunitselect_button01^服装变更|live_stageunitselect_button02^随机编成|live_stageunitselect_button03^随机站位|live_stageunitselect_msg00^设置的偶像将在活动歌曲的舞台中登场
 不会影响一般歌曲和组合编成|live_stageunitselect_msg01^♪{0}|live_stageunitselect_msg02^<color=#00000000>_</color>|live_stageunitselect_msg03^进行过清除后可设置|live_stageunitselect_msg04^随机站位已启用
 <size=20>LIVE时将随机更改站位</size>|live_stageunitselect_appeal_label00^CENTER|live_stageunitselect_appeal_label01^绽放|live_stageunitselect_appeal_button00^随机|live_stageunitselect_appeal_button01^特殊|live_stageunitselect_appeal_button02^异色|live_stageunitselect_appeal_button03^不播放|live_stageunitselect_specialmv_toast_msg_0327^将穿着<color=#e6f078>「7th・Not Alone」</color>的<color=#e6f078>茱莉亚</color>
@@ -12997,22 +13000,22 @@ LIVE券|eventview_event_d_tour_item_label_5^歌曲 Lv|eventview_event_d_tour_ite
 的活动服装|eventview_eventboard_msg_8^{0:F2} 倍！|eventview_eventboard_btn_0^更改|eventview_eventboard_btn_1^说明|eventview_eventboard_btn_2^徽章
 批量使用|eventview_eventboard_label_0^解锁格子|eventview_eventboard_label_1^累计花费徽章数|eventview_eventboard_label_2^活动pt & 徽章
 获得倍率|eventview_eventboard_label_3^获得倍率|eventview_eventboard_label_4^徽章获得
-倍率UP!!|eventview_eventboard_pu_title_0^关于活动pt倍率和徽章倍率|eventview_eventboard_pu_title_1^解锁确认|eventview_eventboard_pu_title_2^解锁完成|eventview_eventboard_pu_title_3^活动pt获得倍率UP！|eventview_eventboard_pu_title_4^报酬确认|eventview_eventboard_pu_title_5^关于活动排名奖励卡偶像的活动服装|eventview_eventboard_pu_title_6^徽章获得倍率UP！|eventview_eventboard_pu_title_7^关于徽章获得倍率|eventview_eventboard_pu_title_8^徽章批量使用确认|eventview_eventboard_pu_title_9^解锁完成|eventview_eventboard_pu_msg_0^LIVE中可获得的活动pt和徽章的获得倍率
+倍率UP!!|eventview_eventboard_pu_title_0^关于活动pt倍率和徽章倍率|eventview_eventboard_pu_title_1^解锁确认|eventview_eventboard_pu_title_2^解锁完成|eventview_eventboard_pu_title_3^活动pt获得倍率UP！|eventview_eventboard_pu_title_4^报酬确认|eventview_eventboard_pu_title_5^三浦あずさのイベント衣装について|eventview_eventboard_pu_title_6^徽章获得倍率UP！|eventview_eventboard_pu_title_7^关于徽章获得倍率|eventview_eventboard_pu_title_8^徽章批量使用确认|eventview_eventboard_pu_title_9^解锁完成|eventview_eventboard_pu_msg_0^LIVE中可获得的活动pt和徽章的获得倍率
 会随着花费徽章数的增加而上升。|eventview_eventboard_pu_msg_1^合计消费{0}个|eventview_eventboard_pu_msg_2^<color=#FF004F>{0:F2}</color>倍|eventview_eventboard_pu_msg_3^要花费徽章解锁格子，
 领取以下的报酬吗？|eventview_eventboard_pu_msg_4^要花费徽章解锁格子，
 解锁以下的剧情吗？|eventview_eventboard_pu_msg_5^要花费徽章解锁格子吗？|eventview_eventboard_pu_msg_6^解锁以下偶像的团队剧情格子后
 才能观看剧情|eventview_eventboard_pu_msg_7^领取了以下的报酬|eventview_eventboard_pu_msg_8^解锁了以下的歌曲|eventview_eventboard_pu_msg_9^解锁了以下的剧情|eventview_eventboard_pu_msg_10^解锁了以下的团队剧情格子|eventview_eventboard_pu_msg_11^剧情「{0}」|eventview_eventboard_pu_msg_12^活动LIVE中可获得的活动pt的
 获得倍率UP！|eventview_eventboard_pu_msg_13^领取了以下的服装|eventview_eventboard_pu_msg_14^<color=#757BAB>♪{0}</color>
-をセットリストに編成可能になります|eventview_eventboard_pu_msg_15^{0}格子|eventview_eventboard_pu_msg_16^已经领取过以下的报酬|eventview_eventboard_pu_msg_17^已解锁以下歌曲|eventview_eventboard_pu_msg_18^已解锁以下剧情|eventview_eventboard_pu_msg_19^已经解锁过以下的格子|eventview_eventboard_pu_msg_20^「如月千早」以外のアイドルの衣装は、それぞれの
+をセットリストに編成可能になります|eventview_eventboard_pu_msg_15^{0}格子|eventview_eventboard_pu_msg_16^已经领取过以下的报酬|eventview_eventboard_pu_msg_17^已解锁以下歌曲|eventview_eventboard_pu_msg_18^已解锁以下剧情|eventview_eventboard_pu_msg_19^已经解锁过以下的格子|eventview_eventboard_pu_msg_20^「三浦あずさ」以外のアイドルの衣装は、それぞれの
 「アイドルボード」にて「衣装マス」を解放することで
 獲得できます。
 
-「如月千早」のイベント衣装は、イベントptランキング報酬
+「三浦あずさ」のイベント衣装は、イベントptランキング報酬
 および累積イベントpt報酬
-SR「めぐり逢えた運命　如月千早」の
+SR「Dance Dance Dance　三浦あずさ」の
 カードを入手することで獲得できます。
 
-そのため、如月千早の「アイドルボード」では、
+そのため、三浦あずさの「アイドルボード」では、
 他のアイドルボードにて「イベント衣装」が獲得できるマスに
 別の報酬が設定されています。
 
@@ -14026,29 +14029,31 @@ Live|eventn_preparation_btn_04^任务|eventn_preparation_btn_05^偶像介绍|eve
 放弃后活动的歌单将被丢弃
 请注意LIVE中断24小时后也会自动放弃|eventn_point_get_pu_text_00^徽章|eventn_point_get_pu_text_01^当前倍率|eventn_point_get_pu_text_02^{0:0.00} 倍|eventn_point_get_pu_text_03^现在的徽章获得倍率 <color=#FF6600>{0:F2}倍！</color>|eventn_point_get_pu_text_04^现在的活动pt获得倍率 <color=#FF004F>{0:F2}倍！</color>|eventn_live_ticket_check_pu_title^查看不足的花费|eventn_live_ticket_check_pu_msg^LIVE券不足
 要前往工作吗？|eventn_live_ticket_check_pu_btn01^前往工作|eventn_info_00_title^关于活动|eventn_info_00^イベントpt・ハイスコアランキング報酬、累積イベントの
-pt報酬に加え、イベントライブで獲得できる運命のエンブレムを
-使ってアイドルボードで豪華報酬を手に入れよう！|eventn_info_01_title^关于限定服装|eventn_info_01^通过累计活动pt报酬可以获得带PST Logo的卡片！
-部分卡片会附带新服装！
-※活动排名奖励卡偶像的服装无法通过偶像板获得|eventn_info_02_title^关于累计活动pt报酬卡片|eventn_info_02^通过累计活动pt报酬可获得的部分卡片会
+pt報酬に加え、イベントライブで獲得できるギャラクシーエンブレムを
+使ってアイドルボードで豪華報酬を手に入れよう！|eventn_info_01_title^关于限定服装|eventn_info_01^累積イベントpt報酬でPSTロゴ付きカードを獲得！
+一部カードは新衣装付き！
+※三浦あずさの衣装はアイドルボードでは入手できません|eventn_info_02_title^关于累计活动pt报酬卡片|eventn_info_02^通过累计活动pt报酬可获得的部分卡片会
 根据获得pt提升MASTER星级|eventn_info_03_title^关于带PST Logo的卡片|eventn_info_03^通过活动pt排名报酬可获得的卡片
 会根据排名提升MASTER星级！|eventn_info_04_title^关于最高得分排名|eventn_info_04^イベント楽曲をプレイしてハイスコアランキング称号を
 手に入れよう！　ハイスコアランキングは
-「Destiny」のスコアで決まります|eventn_info_05_title^关于徽章|eventn_info_05^イベントライブをプレイして運命のエンブレムを獲得！
-獲得したエンブレムでアイドルボードのマスを解放しよう！|eventn_info_06_title^关于偶像板|eventn_info_06^游戏为所有活动成员都准备了偶像板，
-可以在各个面板中获得报酬！
-※活动排名奖励卡偶像的服装无法通过偶像板获得|eventn_info_07_title^关于获得倍率UP加成|eventn_info_07^根据花费徽章的数量，活动pt和徽章的获得倍率UP！
-更有效率地获得累计活动pt报酬和徽章吧！|eventn_info_08_title^关于个人剧情|eventn_info_08^在偶像板中累计解锁5格后就能观看对应的「个人剧情」|eventn_info_09_title^关于LIVE准备|eventn_info_09^ライブ準備で1st～3rdの順番で公演するライブ楽曲を選択！
-イベント楽曲「Destiny」に繋げる
-セットリストを作ろう！|eventn_info_10_title^关于活动歌曲|eventn_info_10^セットリストの最後には、「765PRO ALLSTARS」13人による
-楽曲「Destiny」を楽しめます！
+「ダンス・ダンス・ダンス」のスコアで決まります|eventn_info_05_title^ギャラクシーエンブレムについて|eventn_info_05^イベントライブをプレイしてギャラクシーエンブレムを獲得！
+獲得したエンブレムでアイドルボードのマスを解放しよう！|eventn_info_06_title^关于偶像板|eventn_info_06^メンバー7人全員分のアイドルボードが用意されており、
+それぞれのボードで報酬を獲得できます！
+※三浦あずさの衣装はアイドルボードでは入手できません|eventn_info_07_title^关于获得倍率UP加成|eventn_info_07^根据花费徽章的数量，活动pt和徽章的获得倍率UP！
+更有效率地获得累计活动pt报酬和徽章吧！|eventn_info_08_title^グループコミュについて|eventn_info_08^グループコミュに登場するアイドル全員の「グループコミュ」マスを
+解放すると、アイドルたちのグループの様子を見ることができます！|eventn_info_09_title^关于LIVE准备|eventn_info_09^ライブ準備で1st～3rdの順番で公演するライブ楽曲を選択！
+イベント楽曲「ダンス・ダンス・ダンス」に繋げる
+セットリストを作ろう！|eventn_info_10_title^「ダンス・ダンス・ダンス」について|eventn_info_10^セットリストの最後には、7人による楽曲「ダンス・ダンス・ダンス」
+を楽しめます！
 ※Last楽曲はコースに関わらず消費元気は20固定になります|eventn_info_11_title^关于活动LIVE舞台登场编成|eventn_info_11^设置活动LIVE舞台登场编成后，设定歌曲将优先使用此编成
-游玩活动歌曲的总绽放值和技能等仍然能以一般的组合编成为准！|eventn_info_12_title^关于圆阵演出|eventn_info_12^「Destiny」の登場編成を
+游玩活动歌曲的总绽放值和技能等仍然能以一般的组合编成为准！|eventn_info_12_title^关于圆阵演出|eventn_info_12^「ダンス・ダンス・ダンス」の登場編成を
 オリジナルメンバーで編成すると円陣演出が発生！|eventn_info_13_title^关于活动限定LIVE跳过|eventn_info_13^「LIVE SKIP PASS」剩余次数会在每天00:00重置
 「期间限定LIVE SKIP PASS」的使用期限为活动期间购买日的次日为止|eventn_info_14_title^关于歌单|eventn_info_14^每日歌单和限定任务歌单的进度
-将在每天00:00更新|eventn_info_15_title^本次活动的总结|eventn_info_15^セットリストをプレイしてイベントptや運命のエンブレムを
-獲得！　エンブレムを使ってアイドルボードで様々な報酬を
-手に入れ、イベントを楽しもう！|eventn_info_16_title^关于花费倍率选择|eventn_info_16^可以选择游玩歌单中歌曲时花费的体力或LIVE券数量
-根据花费量可以获得更多活动pt或徽章|eventn_info_17_title^关于花费倍率选择|eventn_info_17^可以选择游玩歌单中歌曲时花费的体力或LIVE券数量
+将在每天00:00更新|eventn_info_15_title^<size=24>1日1回無料 期間限定ライブスキップPASSについて</size>|eventn_info_15^「プレミアムパス」「プレミアムパスDX」「プレミアムパスDX+」の
+ご購入状況に応じて、毎日無料で獲得できる
+「期間限定ライブスキップPASS」の枚数が増加します|eventn_info_16_title^今回のイベントのまとめ|eventn_info_16^セットリストをプレイしてイベントptやギャラクシーエンブレムを
+獲得！　エンブレムを使ってアイドルボードで
+様々な報酬を手に入れ、イベントを楽しもう！|eventn_info_17_title^关于花费倍率选择|eventn_info_17^可以选择游玩歌单中歌曲时花费的体力或LIVE券数量
 根据花费量可以获得更多活动pt或徽章|eventn_info_18_title^关于花费倍率选择|eventn_info_18^可以选择游玩歌单中歌曲时花费的体力或LIVE券数量
 根据花费量可以获得更多活动pt或徽章|eventq_top_achievement_00^<size=20>组合・团队</size>|eventq_top_achievement_01^【组合・团队pt】|eventq_top_achievement_02^【距离获得称号・白】|eventq_top_achievement_03^【距离获得称号・黑】|eventq_top_achievement_04^还需|eventq_top_achievement_05^寄语|eventq_top_achievement_06^<size=20>排名/pt报酬</size>|eventq_top_highscore_ranking^最高得分
 排名|eventq_liveresult_00_00^组合・团队称号「{0}」|eventq_liveresult_01_00^获得组合・团队称号|eventq_liveresult_01_01^获得报酬|eventq_liveresult_02_01^报酬将发放到礼物中|eventq_lottery_title_01^シアターくじ|eventq_lottery_idol_select_msg^请选择
@@ -16319,7 +16324,7 @@ AUTO LIVE继续|live_play_popup_btn_09^放弃|live_play_popup_btn_10^回复全�
 リトライしますか？|live_play_popup_msg_32^要使用<color=#757BAB>AUTO LIVE PASS</color>
 切换为AUTO LIVE吗？|live_play_popup_label_30^剩余重试次数|live_play_popup_label_31^期间限定AUTO LIVE PASS|live_play_popup_label_32^AUTO LIVE PASS|live_play_popup_value_30^{0}次|live_play_popup_value_31^{0}枚|live_play_popup_max^MAX|live_result_replay_live_confirm_pass_4^LIVE SKIP PASS|jobv_continuous_setting_button^连续工作
 设置|navi_shop_10_108^剧场DX
-点数交换所|navi_buy_jewel_result_bonus_title_shop_item_premium_pass_14_item^购买完成|navi_buy_jewel_result_bonus_msg_shop_item_premium_pass_14_item^购买了1枚BOT VOL.4券|navi_buy_other_result_warning_shop_item_premium_pass_14_1^AUTO LIVE PASS持有上限+5枚、每日获得数+1枚|navi_buy_other_result_warning_shop_item_premium_pass_14_2^活动期间每日的LIVE SKIP PASS获得数+1枚|navi_buy_other_result_warning_shop_item_premium_pass_14_3^リザルト自動進行「高速」＆イベント中の「続けて準備」配置変更機能|navi_buy_other_result_warning_shop_item_premium_pass_14_4^「ライブ再演」配置変更機能＆最大連続回数増加|navi_buy_other_result_warning_shop_item_premium_pass_14_5^「アイドルおまかせコーデ」機能|navi_buy_other_result_notice_pu_tiitle^通知|navi_buy_other_result_notice_pu_msg^X-STREAM VOL.1チケット
+点数交换所|navi_buy_jewel_result_bonus_title_shop_item_premium_pass_14_item^购买完成|navi_buy_jewel_result_bonus_msg_shop_item_premium_pass_14_item^购买了1枚BOT VOL.4券|navi_buy_other_result_warning_shop_item_premium_pass_14_1^AUTO LIVE PASS持有上限+5枚、每日获得数+1枚|navi_buy_other_result_warning_shop_item_premium_pass_14_2^活动期间每日的LIVE SKIP PASS获得数+1枚|navi_buy_other_result_warning_shop_item_premium_pass_14_3^リザルト自動進行「高速」＆イベント中の「続けて準備」配置変更機能|navi_buy_other_result_warning_shop_item_premium_pass_14_4^「ライブ再演」配置変更機能＆最大連続回数増加|navi_buy_other_result_warning_shop_item_premium_pass_14_5^「アイドルおまかせコーデ」機能|navi_buy_other_result_notice_pu_tiitle^通知|navi_buy_other_result_notice_pu_msg^X-STREAM VOL.2チケット
 プレミアムパスDX
 プレミアムパスDX+
 が購入可能になりました|navi_buy_other_detail_popup_title_shop_item_premium_pass_14^购买高级通行证|navi_buy_other_detail_popup_msg_shop_item_premium_pass_14^プレミアムパスは、豪華な報酬やイベントに便利な機能など、様々な特典が付いた内容
@@ -16550,7 +16555,7 @@ BOTパス共通衣装引換券を利用することで、衣装を入手でき�
 ※異なる機種やOS間の引き継ぎを行った場合は、購入履歴や獲得したBOT VOL.4
 　ポイントなど全ての情報が引き継がれます。
 ※本商品の購入金額は未成年者の方の購入限度額に含まれますのでご注意ください。|navi_buy_deluxe_item_label_01^已购买
-DX+|navi_buy_deluxe_item_limit_date^<color=#E6F078>2026/11/30 23:59</color>まで|navi_buy_deluxe_item_button_01^详情/购买|navi_buy_deluxe_item_button_02^详情|navi_buy_premium_pass_deluxe_detail_pu_title^关于高级通行证DX/高级通行证DX+|navi_buy_premium_pass_deluxe_detail_pu_detail_button^详情|navi_buy_premium_pass_deluxe_detail_pu_overview^确认完各高级通行证的特典内容后，根据游玩风格选择DX或DX+吧！|navi_buy_premium_pass_deluxe_detail_pu_possession_label^持有百万宝石|navi_buy_premium_pass_deluxe_detail_pu_item_type^付费|navi_buy_premium_pass_deluxe_detail_pu_buy_deluxe_button^DX购买|navi_buy_premium_pass_deluxe_detail_pu_buy_deluxe_plus_button^DX+购买|navi_buy_premium_pass_deluxe_detail_dx_mini_pu_title^关于高级通行证DX和特典|navi_buy_premium_pass_deluxe_detail_dx_mini_pu_message^「プレミアムパスDX」「プレミアムパスDX+」は、プレミアムパスをご購入いただいた方のみ追加できるアップグレードパスです。
+DX+|navi_buy_deluxe_item_limit_date^<color=#E6F078>2026/12/31 23:59</color>まで|navi_buy_deluxe_item_button_01^详情/购买|navi_buy_deluxe_item_button_02^详情|navi_buy_premium_pass_deluxe_detail_pu_title^关于高级通行证DX/高级通行证DX+|navi_buy_premium_pass_deluxe_detail_pu_detail_button^详情|navi_buy_premium_pass_deluxe_detail_pu_overview^确认完各高级通行证的特典内容后，根据游玩风格选择DX或DX+吧！|navi_buy_premium_pass_deluxe_detail_pu_possession_label^持有百万宝石|navi_buy_premium_pass_deluxe_detail_pu_item_type^付费|navi_buy_premium_pass_deluxe_detail_pu_buy_deluxe_button^DX购买|navi_buy_premium_pass_deluxe_detail_pu_buy_deluxe_plus_button^DX+购买|navi_buy_premium_pass_deluxe_detail_dx_mini_pu_title^关于高级通行证DX和特典|navi_buy_premium_pass_deluxe_detail_dx_mini_pu_message^「プレミアムパスDX」「プレミアムパスDX+」は、プレミアムパスをご購入いただいた方のみ追加できるアップグレードパスです。
 アプリ内のショップにて、有償ミリオンジュエルで購入でき、お客様のプレイスタイルに合わせていずれかをお選びいただけます。
 
 ※「プレミアムパスDX」をご購入後でも、差額の有償ミリオンジュエルにて「プレミアムパスDX+」へアップグレードすることが可能です。
@@ -16709,8 +16714,8 @@ DX+|navi_buy_deluxe_item_limit_date^<color=#E6F078>2026/11/30 23:59</color>ま�
 ・シアターカジュアル衣装の場合（13着）：2セット
 
 ■早期継続購入特典
-2026年10月以降、毎月2日までに「プレミアムパスDX+」を継続購入された方は、早期購入特典として、シアターDXポイントが追加で100pt獲得できます。
-また、2026年9月から2026年11月まで3ヶ月連続で購入していただくと、継続購入特典としてシアターDXポイントをさらに100pt獲得できます。
+2027年1月以降、毎月2日までに「プレミアムパスDX+」を継続購入された方は、早期購入特典として、シアターDXポイントが追加で100pt獲得できます。
+また、2026年12月から2027年2月まで3ヶ月連続で購入していただくと、継続購入特典としてシアターDXポイントをさらに100pt獲得できます。
 
 ※獲得したシアターDXポイントには有効期限があり、その期限を超えるとシアターDXポイントは失効します。有効期限は、「劇場＞ナビ＞ショップ＞プレミアムパス交換所＞シアターDXポイント交換所」で確認できます。
 
@@ -17706,10 +17711,10 @@ X-STREAMパス共通衣装引換券を利用することで、衣装を入手で
 ※本商品の購入金額は未成年者の方の購入限度額に含まれますのでご注意ください。|navi_buy_premium_pass_deluxe_purchase_success_pu_warning7_11^ミニゲームに関する一部ミッションの進行度2倍|navi_deluxe_shop_tab_3^装饰品|navi_deluxe_shop_tab_4^卡片|navi_deluxe_shop_item_button_4^交换|navi_deluxe_shop_item_preview_button^预览|navi_deluxe_shop_item_result_door_deco_settings_button^前往设置|navi_deluxe_shop_item_result_standpop_settings_button^前往设置|navi_deluxe_shop_item_card_costume_preview_button^试穿|navi_deluxe_shop_item_card_costume_shake_button^摇晃|navi_deluxe_shop_item_card_exchange_button^交换|navi_deluxe_shop_card_confirm_title^交换内容确认|navi_deluxe_shop_card_confirm_message^シアターDXポイントを使用して以下のカードと交換します
 よろしいですか?|navi_deluxe_shop_card_result_title^交换结果确认|navi_deluxe_shop_card_result_message^以下のカードが直接付与されました|seasonpass_costume_exchange_with_filter_info_title_10223^X-STREAMパス共通衣装引換券について|seasonpass_costume_exchange_with_filter_info_message_10223^X-STREAMパス共通衣装引換券を使ってX-STREAMシリーズのお好きなプレミアムパス特典衣装と交換できます
 
-X-STREAMパス共通衣装引換券は<color=#FF0098>X-STREAM VOL.1パス内の
+X-STREAMパス共通衣装引換券は<color=#FF0098>X-STREAM VOL.2パス内の
 「プレミアム」報酬を解放することで獲得</color>できます
 <color=#FF0098>「プレミアム」報酬を解放するためには、プレミアムパスの
-購入特典などで獲得できるX-STREAM VOL.1チケットが必要</color>に
+購入特典などで獲得できるX-STREAM VOL.2チケットが必要</color>に
 なります|seasonpass_reward_pu_title_00_season_15^X-STREAM VOL.1パス|seasonpass_reward2_pu_msg_02_season_15^<color=#E6F078>X-STREAM VOL.1チケット</color>を使用すると解放できます|seasonpass_reward_pu_label_00_season_15^<size=14>X-STREAM VOL.1 pt</size>|seasonpass_reward_pu_point_exchange_error_msg_00_season_15^X-STREAM VOL.1ポイントは最大値まで獲得しています|seasonpass_point_exchange_pu_title_00_season_15^X-STREAM VOL.1ポイント交換|seasonpass_point_exchange_pu_msg_00_season_15^有償ミリオンジュエル<color=#FF0098FF>{0}</color>個を使用して
 X-STREAM VOL.1ポイント<color=#FF0098FF>{1}</color>ポイントと交換します
 交換回数を選択してください|seasonpass_point_exchange_pu_warning_00_season_15^<size=17>X-STREAM VOL.1ポイントは、{0}/{1:00}/{2:00} {3:00}:{4:00}まで交換できます</size>|seasonpass_point_exchange_pu_warning_01_season_15^<size=17>交換できるX-STREAM VOL.1ポイントは、{0}ポイントまでです</size>|seasonpass_point_exchange_pu_warning_02_season_15^<size=17>X-STREAM VOL.1ポイントは、2026/12/16にリセットされます</size>|seasonpass_point_exchange_pu_label_00_season_15^現在のポイント|seasonpass_point_exchange_pu_label_01_season_15^交換後のポイント|seasonpass_point_exchange_check_pu_title_00_season_15^<size=30>X-STREAM VOL.1ポイント交換</size>|seasonpass_point_exchange_check_pu_msg_00_season_15^有償ミリオンジュエル{0}個を使用して
@@ -17842,4 +17847,242 @@ X-STREAM VOL.1ポイントを交換しますか？|seasonpass_point_exchange_che
 部分服装可以在商店购买|playlist_my_unit_select_costume_bulk_change_msg_2^也应用于
 其他团队|playlist_my_add_song_select_pu_song_count_format^{0}/{1}|playlist_my_add_song_select_pu_non_selected_message^请选择歌曲|display_character_ongakup^音乐制作人|display_character_netosuwaceo^NetSwa CEO|display_character_onngakukiji^音乐报道|display_character_sukautoman^星探|live_unit_slt_55^{0} (うち{1}枚)|gasha2_top_desc_gid_70543^「ハーフアニバーサリー記念！39ガシャ VOL.1」開催！
 有償ミリオンジュエル390個で引ける<color=#FF0098>1回ガシャ</color>でSSRの出現率はなんと<color=#FF0098>39％</color>！
-さらに出現するSSRカードは52人の「ミリオンフェスカード」と「期間限定カード」のみ！|gasha2_top_balloon_gid_70543^SR以上确定！|gasha2_top_pop_confirm_title_gid_70543^<size=27>ハーフアニバーサリー記念！39ガシャ VOL.1</size>
+さらに出現するSSRカードは52人の「ミリオンフェスカード」と「期間限定カード」のみ！|gasha2_top_balloon_gid_70543^SR以上确定！|gasha2_top_pop_confirm_title_gid_70543^<size=27>ハーフアニバーサリー記念！39ガシャ VOL.1</size>|display_character_reonazusa^玲音・あずさ|unitselect_tips_dadada_00_title^楽曲「ダンス・ダンス・ダンス」について|unitselect_tips_dadada_00^特別な7人編成のユニットライブをお楽しみいただけます|eventview_item_shop_message_balloon^無料アイテム配布中！|eventview_item_shop_btn_00^受け取る|eventview_item_shop_btn_01^無料アイテム
+一括受け取り|eventview_item_shop_exchange_0^無料|gasha_notice_16^思わず一緒に踊りたくなる♪1枚です！|navi_buy_jewel_result_bonus_title_shop_item_premium_pass_16_item^購入完了|navi_buy_jewel_result_bonus_msg_shop_item_premium_pass_16_item^X-STREAM VOL.2チケットを1枚購入しました|navi_buy_other_result_warning_shop_item_premium_pass_16_1^オートライブPASSの所有上限数+5枚、デイリー獲得数+1枚|navi_buy_other_result_warning_shop_item_premium_pass_16_2^イベント期間中のライブスキップPASSのデイリー獲得数+1枚|navi_buy_other_result_warning_shop_item_premium_pass_16_3^リザルト自動進行「高速」|navi_buy_other_result_warning_shop_item_premium_pass_16_4^「ライブ再演」配置変更機能＆最大連続回数増加|navi_buy_other_result_warning_shop_item_premium_pass_16_5^「アイドルおまかせコーデ」機能|navi_buy_other_result_warning_shop_item_premium_pass_16_set_1^オートライブPASSの所有上限数+5枚、デイリー獲得数+1枚|navi_buy_other_result_warning_shop_item_premium_pass_16_set_2^イベント期間中のライブスキップPASSのデイリー獲得数+1枚|navi_buy_other_result_warning_shop_item_premium_pass_16_set_3^リザルト自動進行「高速」|navi_buy_other_result_warning_shop_item_premium_pass_16_set_4^「ライブ再演」配置変更機能＆最大連続回数増加|navi_buy_other_result_warning_shop_item_premium_pass_16_set_5^「アイドルおまかせコーデ」機能|navi_buy_other_result_notice_pu_msg2^プレミアムパスDX
+プレミアムパスDX+
+が購入可能になりました|navi_buy_other_detail_popup_title_shop_item_premium_pass_16^プレミアムパス購入|navi_buy_other_detail_popup_msg_shop_item_premium_pass_16^プレミアムパスは、豪華な報酬やイベントに便利な機能など、
+様々な特典が付いた内容となります。
+
+セット内容に含まれる「X-STREAM VOL.2チケット」は、
+『X-STREAM VOL.2パス内の「プレミアム」報酬』と
+『アイドルのメール』を解放することができます。
+
+詳細は以下の内容をご確認ください。
+
+<color=#FF0098>＜プレミアムパスのセット内容＞</color>
+　オートライブPASS特典
+　ライブスキップPASS特典
+　リザルト自動進行機能「高速」の解放
+　「ライブ再演」の最大連続回数増加
+　「ライブ再演」ボタン配置変更機能の解放
+　アイドルおまかせコーデ機能の解放
+<color=#FF0098>＜販売価格＞</color>
+　{0}
+
+<color=#FF0098>＜プレミアムパスの有効期間＞</color>
+　2027/02/28（日）23:59まで
+
+<color=#FF0098>＜アイテムの使用期限と各特典の利用期限＞</color>
+　①X-STREAM VOL.2チケット
+　　使用期限：2027/03/15（月）23:59まで
+
+　②オートライブPASS特典
+　③ライブスキップPASS特典
+　④リザルト自動進行機能「高速」の解放
+　⑤「ライブ再演」の最大連続回数増加
+　⑥「ライブ再演」ボタン配置変更機能の解放
+　　利用期限：2027/03/15（月）23:59まで
+
+　⑦アイドルおまかせコーデ機能の解放
+　　利用期限：2027/02/28（日）23:59まで
+
+※複数のプレミアムパスを購入し、②～⑦の特典の利用期間が重複した場合、
+　特典の効果は重複いたしません。予めご了承ください。
+
+<color=#FF0098>＜X-STREAM VOL.2チケットについて＞</color>
+「劇場メニュー＞X-STREAMパス」内のプレミアム特典を解放することが
+できるチケットです。
+
+プレミアム特典は、「PRINCESS STARS」「FAIRY STARS」「ANGEL STARS」
+「765PRO ALLSTARS」の4グループがあり、X-STREAM VOL.2チケット1枚で
+任意の1グループの「プレミアム」報酬とメールを解放できます。
+
+■プレミアム報酬
+X-STREAM VOL.2パスの「プレミアム」報酬が追加されます。
+「プレミアム」報酬は、衣装引換券やプレミアムメダルなどのアイテムを
+獲得することができます。
+
+・「プレミアム」報酬で獲得できるアイテム
+X-STREAM VOL.2ポイントを集めることで、以下のアイテムを追加報酬として
+獲得することができます。
+
+X-STREAMパス共通衣装引換券　13枚
+グループに所属するアイドル13人のスタイルドロップ　各20個
+キラメキのしずく　100個
+プレミアムメダル　150枚
+スパークドリンク20　10個
+オートライブPASS　10枚
+マスターピース R　100個
+レッスンチケット R　400枚
+レッスンチケット SR　10枚
+レッスンチケット SSR　3枚
+
+また、全ての報酬を獲得したあとは、500ポイントごとに最大35000ポイントまで、
+以下のアイテムを特別報酬として獲得できます。
+スパークドリンク20　1個
+
+・X-STREAMパス共通衣装引換券と入手できる衣装について
+「劇場メニュー＞X-STREAMパス＞交換所＞衣装交換」から
+X-STREAMパス共通衣装引換券を利用することで、衣装を入手できます。
+<color=#FF0098>X-STREAMパス共通衣装引換券は、チケットで解放したグループに限らず、交換可能な
+全ての衣装の中からお好きなアイドルの衣装を1着、個別に選択して交換できます。</color>
+
+※X-STREAMパス共通衣装引換券に使用期限はございません。
+
+・プレミアムメダルについて
+「プレミアムメダルショップ」でアイテム等と交換できるメダルです。
+
+■メール
+解放したグループのアイドル13人から、アプリ内の「モバイル」宛に、
+選択肢付きのメールが届きます。
+
+メールは2026/12/01（火）18:00から一定期間ごとに届きます。
+
+※X-STREAM VOL.2チケットを利用してメールを解放した際、利用時までに受信が
+　可能なメールが一括で送信されますので、利用開始日時に関係なく、全てのメールを
+　受け取ることができます。
+※メールは、メール配信後の毎週金曜日に「劇場＞アイドル＞アイドル詳細＞演出」に
+　アーカイブされます。
+※アーカイブを確認するには、「劇場メニュー＞モバイル」から対象のメールを返信分
+　まで読み終えている必要があります。
+
+<color=#FF0098>＜オートライブPASS特典＞</color>
+オートライブPASSの所有上限が5枚、デイリーの獲得枚数が1枚追加されます。
+
+購入前：所有上限15枚、デイリー獲得枚数1枚
+↓
+購入後：所有上限20枚、デイリー獲得枚数2枚
+
+※デイリーの獲得枚数は、プレミアムパスの購入翌日から追加されます。
+
+<color=#FF0098>＜ライブスキップPASS特典＞</color>
+イベント期間中のライブスキップPASSのデイリーの獲得枚数が1枚追加されます。
+
+購入前：デイリー獲得枚数3枚
+↓
+購入後：デイリー獲得枚数4枚
+
+※デイリーの獲得枚数は、プレミアムパスの購入翌日から追加されます。
+
+<color=#FF0098>＜リザルト自動進行機能「高速」の解放＞</color>
+リザルト自動進行機能で「高速」を選択できるようになります。
+
+※リザルト自動進行機能は、ライブ・オファー・一部のイベントお仕事の
+　リザルト画面において、画面をタッチしなくても自動で画面が進行する機能です。
+
+<color=#FF0098>＜「ライブ再演」の最大連続回数増加＞</color>
+ライブ再演の最大連続回数が5回増加して最大20回になります。
+
+※詳細は「劇場＞ナビ＞ヘルプ＞ライブ＞ライブ再演」をご確認ください。
+
+<color=#FF0098>＜「ライブ再演」ボタン配置変更機能の解放＞</color>
+ライブレポート画面右上の「ライブ再演」ボタンに「配置変更」が追加され、
+選択できるようになります。
+
+※「ライブ再演」ボタン配置変更機能は、ライブレポート画面で「OK」ボタンと
+　「ライブ再演」ボタンの位置を入れ替えることができる機能です。
+
+<color=#FF0098>＜アイドルおまかせコーデ機能の解放＞</color>
+「ナビ＞衣装設定＞私服の設定」に「アイドルおまかせコーデ」が追加され、
+設定できるようになります。
+
+※「アイドルおまかせコーデ」は、アイドルたちが毎日私服と髪型を考えて劇場に
+　来てくれるようになる機能です。
+　詳細は「劇場＞ナビ＞ヘルプ＞ナビ＞衣装設定」の「私服の設定」項目を
+　ご確認ください。
+
+■注意事項
+※本商品は、1つのゲームIDに対して1回のみ購入することができます。
+※異なる機種やOS間の引き継ぎを行った場合は、購入履歴や獲得した
+　X-STREAM VOL.2ポイントなど全ての情報が引き継がれます。
+※本商品の購入金額は未成年者の方の購入限度額に含まれますのでご注意ください。|navi_buy_other_detail_popup_title_shop_item_premium_pass_16_item^X-STREAM VOL.2チケット購入|navi_buy_other_detail_popup_msg_shop_item_premium_pass_16_item^本商品は「プレミアムパス」の購入後にお買い求めいただける商品で、最大で3回まで
+購入することができます。
+
+<color=#FF0098>＜販売内容＞</color>
+　X-STREAM VOL.2チケット　1枚
+
+<color=#FF0098>＜販売価格＞</color>
+　{0}
+
+<color=#FF0098>＜使用期限＞</color>
+　2027/03/15（月）23:59まで
+
+<color=#FF0098>＜X-STREAM VOL.2チケットの全購入特典＞</color>
+X-STREAM VOL.2チケットを全て購入すると、以下のアイテムを獲得できます。
+　無償ミリオンジュエル　450個
+
+<color=#FF0098>＜X-STREAM VOL.2チケットについて＞</color>
+「劇場メニュー＞X-STREAMパス」内のプレミアム特典を解放することが
+できるチケットです。
+
+プレミアム特典は、「PRINCESS STARS」「FAIRY STARS」「ANGEL STARS」
+「765PRO ALLSTARS」の4グループがあり、X-STREAM VOL.2チケット1枚で
+任意の1グループの「プレミアム」報酬とメールを解放できます。
+
+■プレミアム報酬
+X-STREAM VOL.2パスの「プレミアム」報酬が追加されます。
+「プレミアム」報酬は、衣装引換券やプレミアムメダルなどのアイテムを
+獲得することができます。
+
+・「プレミアム」報酬で獲得できるアイテム
+X-STREAM VOL.2ポイントを集めることで、以下のアイテムを追加報酬として
+獲得することができます。
+
+X-STREAMパス共通衣装引換券　13枚
+グループに所属するアイドル13人のスタイルドロップ　各20個
+キラメキのしずく　100個
+プレミアムメダル　150枚
+スパークドリンク20　10個
+オートライブPASS　10枚
+マスターピース R　100個
+レッスンチケット R　400枚
+レッスンチケット SR　10枚
+レッスンチケット SSR　3枚
+
+また、全ての報酬を獲得したあとは、500ポイントごとに最大35000ポイントまで、
+以下のアイテムを特別報酬として獲得できます。
+スパークドリンク20　1個
+
+・X-STREAMパス共通衣装引換券と入手できる衣装について
+「劇場メニュー＞X-STREAMパス＞交換所＞衣装交換」から
+X-STREAMパス共通衣装引換券を利用することで、衣装を入手できます。
+<color=#FF0098>X-STREAMパス共通衣装引換券は、チケットで解放したグループに限らず、交換可能な
+全ての衣装の中からお好きなアイドルの衣装を1着、個別に選択して交換できます。</color>
+
+※X-STREAMパス共通衣装引換券に使用期限はございません。
+
+・プレミアムメダルについて
+「プレミアムメダルショップ」でアイテム等と交換できるメダルです。
+
+■メール
+解放したグループのアイドル13人から、アプリ内の「モバイル」宛に、
+選択肢付きのメールが届きます。
+
+メールは2026/12/01（火）18:00から一定期間ごとに届きます。
+
+※X-STREAM VOL.2チケットを利用してメールを解放した際、利用時までに受信が
+　可能なメールが一括で送信されますので、利用開始日時に関係なく、全てのメールを
+　受け取ることができます。
+※メールは、メール配信後の毎週金曜日に「劇場＞アイドル＞アイドル詳細＞演出」に
+　アーカイブされます。
+※アーカイブを確認するには、「劇場メニュー＞モバイル」から対象のメールを返信分
+　まで読み終えている必要があります。
+
+■注意事項
+※本商品は、「プレミアムパス」購入後に購入可能になります。
+※本商品は、1つのゲームIDに対して3回まで購入することができます。
+※異なる機種やOS間の引き継ぎを行った場合は、購入履歴や獲得した
+　X-STREAM VOL.2ポイントなど全ての情報が引き継がれます。
+※本商品の購入金額は未成年者の方の購入限度額に含まれますのでご注意ください。|navi_buy_other_detail_popup_title_shop_item_premium_pass_16_set^プレミアムパス コンプリートパック購入|navi_buy_other_detail_popup_msg_shop_item_premium_pass_16_set^プレミアムパス コンプリートパックは、以下の内容がすべて含まれたセット商品です。
+・「プレミアムパス ※特典含む」
+・「X-STREAM VOL.2チケット」3枚
+
+■注意事項
+※本商品には、以下のアイテムが付属します。
+　「X-STREAM VOL.2チケット」全購入特典：無償ミリオンジュエル450個
+※セットに含まれた内容のいずれかを購入済みの場合、重複しての購入はできません。
+※「プレミアムパス」および「X-STREAM VOL.2チケット」の詳細については、
+　各商品の「詳細/購入」ボタンよりご確認ください。|seasonpass_reward_pu_title_00_season_16^X-STREAM VOL.2パス|seasonpass_reward2_pu_msg_02_season_16^<color=#E6F078>X-STREAM VOL.2チケット</color>を使用すると解放できます|seasonpass_reward_pu_label_00_season_16^<size=14>X-STREAM VOL.2 pt</size>|seasonpass_reward_pu_point_exchange_error_msg_00_season_16^X-STREAM VOL.2ポイントは最大値まで獲得しています|seasonpass_point_exchange_pu_title_00_season_16^X-STREAM VOL.2ポイント交換|seasonpass_point_exchange_pu_msg_00_season_16^有償ミリオンジュエル<color=#FF0098FF>{0}</color>個を使用して
+X-STREAM VOL.2ポイント<color=#FF0098FF>{1}</color>ポイントと交換します
+交換回数を選択してください|seasonpass_point_exchange_pu_warning_00_season_16^<size=17>X-STREAM VOL.2ポイントは、{0}/{1:00}/{2:00} {3:00}:{4:00}まで交換できます</size>|seasonpass_point_exchange_pu_warning_01_season_16^<size=17>交換できるX-STREAM VOL.2ポイントは、{0}ポイントまでです</size>|seasonpass_point_exchange_pu_warning_02_season_16^<size=17>X-STREAM VOL.2ポイントは、2027/3/16にリセットされます</size>|seasonpass_point_exchange_pu_label_00_season_16^現在のポイント|seasonpass_point_exchange_pu_label_01_season_16^交換後のポイント|seasonpass_point_exchange_check_pu_title_00_season_16^<size=30>X-STREAM VOL.2ポイント交換</size>|seasonpass_point_exchange_check_pu_msg_00_season_16^有償ミリオンジュエル{0}個を使用して
+X-STREAM VOL.2ポイントを交換しますか？|seasonpass_point_exchange_check_pu_label_00_season_16^X-STREAM VOL.2ポイント|seasonpass_point_exchange_result_pu_msg_00_season_16^X-STREAM VOL.2ポイントを交換しました|seasonpass_point_exchange_result_pu_label_00_season_16^X-STREAM VOL.2ポイント|seasonpass_point_achievement_pu_title_00_season_16^X-STREAM VOL.2パス達成|seasonpass_point_achievement_pu_msg_00_season_16^X-STREAM VOL.2パスの達成報酬がプレゼントに送られました|seasonpass_premium_release_pu_warn_season_16^メールは2026/12/01から一定期間ごとに届きます|seasonpass_premium_release_complete_pu_warn_season_16^メールは2026/12/01から一定期間ごとに届きます|seasonpass_season_select_logo_season_16^X-STREAM VOL.2

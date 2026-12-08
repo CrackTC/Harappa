@@ -1,15 +1,15 @@
 event_0172_story_intro_1000_102mis^シャケシャケシャケナベイベ～♪♪
-お前の笑顔に首ったけさ～♪♪|event_0172_story_intro_1001_102mis^あっ、{$P$}さん！
-おはようございまーす！|event_0172_story_intro_1002_p^（しまった。
-目を合わせないようにしていたのに……）|event_0172_story_intro_1003_102mis^どうかしたんですか？　……ああっ！
-もしかして、み、見られちゃいました……？|event_0172_story_intro_1004_102mis^驚かせちゃってすみません！　実は社長さんに
-頼まれて、ライブのMCを練習してたんです。|event_0172_story_intro_1005_p^ライブのMCの練習……？
-誰か、ライブをするんですか？|event_0172_story_intro_1006_102mis^それが、詳しいことは私も聞かされていなくて……。|event_0172_story_intro_1007_102mis^{$P$}さんと一緒に来てほしいって
-ことだったので、今から行ってみませんか？|event_0172_story_intro_1008_p^そうですね。とにかく、行ってみましょうか。|event_0172_story_intro_1009_102mis^はい！|event_0172_story_intro_1010_null^そして……|event_0172_story_intro_1011_president^君……。
-私達と、バンドを組んでみないかね！？|event_0172_story_intro_1012_p^やっぱり、そういうお話ですか……
+お前の笑顔に首ったけさ～♪♪|event_0172_story_intro_1001_102mis^啊，{$P$}先生！
+早上好——！|event_0172_story_intro_1002_p^（しまった。
+目を合わせないようにしていたのに……）|event_0172_story_intro_1003_102mis^怎么了？  ……啊啊！
+难道说，被、被听到了……？|event_0172_story_intro_1004_102mis^驚かせちゃってすみません！　実は社長さんに
+頼まれて、ライブのMCを練習してたんです。|event_0172_story_intro_1005_p^Live的MC练习……？
+有人要办演唱会吗？|event_0172_story_intro_1006_102mis^それが、詳しいことは私も聞かされていなくて……。|event_0172_story_intro_1007_102mis^{$P$}さんと一緒に来てほしいって
+ことだったので、今から行ってみませんか？|event_0172_story_intro_1008_p^是啊。总之，去看看吧。|event_0172_story_intro_1009_102mis^好的！|event_0172_story_intro_1010_null^然后……|event_0172_story_intro_1011_president^你……。
+要不要和我们组个乐队！？|event_0172_story_intro_1012_p^やっぱり、そういうお話ですか……
 何となく予感はしていました。|event_0172_story_intro_1013_president^実は最近、バンド物のドラマにハマってね。
-つい、懐かしくなってしまったんだよ。|event_0172_story_intro_1014_president^私と音無君、青羽君、君で、
-社長＆事務員バンドを組もうじゃないか！|event_0172_story_intro_1015_p^すみませんが、お断りします。|event_0172_story_intro_1016_president^ま、待ちたまえ、君ィ！|event_0172_story_intro_1017_president^ただのおじさんよりも、楽器が弾けるおじさんのほうが
+つい、懐かしくなってしまったんだよ。|event_0172_story_intro_1014_president^由我、音无君、青羽君和你，
+组一支社长和事务员乐队吧！|event_0172_story_intro_1015_p^对不起，我拒绝。|event_0172_story_intro_1016_president^等、等等啊，你！|event_0172_story_intro_1017_president^ただのおじさんよりも、楽器が弾けるおじさんのほうが
 カッコイイ……君も、そうは思わないかね？|event_0172_story_intro_1018_p^そうは言っても、大事な仕事がありますし……
 楽器を練習する時間が、取れそうにないですから。|event_0172_story_intro_1019_101kot^すみません、{$P$}さん。
 私も止めたんですけど、社長がノリノリで……。|event_0172_story_intro_1020_president^そういう音無君こそ、乗り気だっただろう？　さっき
@@ -25,11 +25,11 @@ event_0172_story_intro_1000_102mis^シャケシャケシャケナベイベ～♪
 ま、無理強いはすまい。|event_0172_story_intro_1030_president^社長＆事務員バンドは、
 スリーピースバンドとして活動する事にするよ。|event_0172_story_intro_1031_101kot^{$P$}さんが不在となると、
 演奏は、私と社長だけになっちゃいそうですね……。|event_0172_story_intro_1032_president^まあ、それはそうとして……
-君、バンドはいいものだよ。|event_0172_story_intro_1033_president^事務所のアイドル達でバンドを組むというのも
-いいんじゃないか？|event_0172_story_intro_1034_p^なるほど。それは新しい試みですね……
+君、バンドはいいものだよ。|event_0172_story_intro_1033_president^让事务所的偶像们组个乐队，
+不也很好吗？|event_0172_story_intro_1034_p^なるほど。それは新しい試みですね……
 今までにないパフォーマンスができそうです。|event_0172_story_intro_1035_president^プロデュースの事ならば、
 君も興味を持ってくれるようだね。|event_0172_story_intro_1036_president^やる気のあるアイドルがいるなら、私もサポートを
 惜しまない。君も、考えておいてくれないか？|event_0172_story_intro_1037_p^そういう事でしたら、わかりました。
-みんなの希望も聞いてみますね。|event_0172_story_intro_1038_president^ああ。頼んだよ、君！|event_0172_story_intro_1039_p^（アイドル達でバンドか……メンバーによっては、
+みんなの希望も聞いてみますね。|event_0172_story_intro_1038_president^嗯。拜托你了！|event_0172_story_intro_1039_p^（アイドル達でバンドか……メンバーによっては、
 一から楽器を習得する事になるけど……）|event_0172_story_intro_1040_p^（モチベーションを持って挑戦してくれる、
 そんなメンバーが見つかるといいな！）

@@ -6518,7 +6518,7 @@ Princess|common_param_05^Lv|common_param_06^技能|common_param_07^技能Lv|comm
 <size=20>「{0}」</size>。
 确定要进行工作吗？|common_check_no_get_event_pt_pu_msg_01^现在正在举办活动
 <size=20>「{0}」</size>。
-确定要进行LIVE吗？|common_check_no_get_event_pt_pu_msg_02^此活动不再提示|common_check_no_get_event_pt_pu_msg_03^イベントptおよびエンブレムを獲得することはできません|common_check_no_get_event_pt_pu_msg_04^イベントptおよびエンブレムを獲得することはできません|common_check_no_get_event_pt_pu_msg_05^存在中断的宣传活动或举办中的舞台
+确定要进行LIVE吗？|common_check_no_get_event_pt_pu_msg_02^此活动不再提示|common_check_no_get_event_pt_pu_msg_03^このままお仕事を行った場合、イベントptを獲得することはできません|common_check_no_get_event_pt_pu_msg_04^このままライブを行った場合、イベントptを獲得することはできません|common_check_no_get_event_pt_pu_msg_05^存在中断的宣传活动或举办中的舞台
 将移动到活动专题页|common_check_no_get_event_pt_pu_msg_06^存在公演中的歌单
 将移动到活动专题页|common_check_no_get_event_pt_pu_msg_07^存在中断的宣传活动或优雅舞台
 将移动到活动专题页|common_check_no_get_event_pt_pu_btn_00^前往活动|common_song_download_pu_title^下载|common_song_download_pu_msg^将要下载歌曲|common_result_idol_bonus_msg_00^<size=14>×</size><size=16>{0:#.##}</size>|common_getitem_pu_msg_0^获得了以下的道具|common_getitem_pu_msg_1^解锁了以下的歌曲|common_getitem_pu_msg_2^获得了以下的服装|common_getitem_pu_msg_3^获得了以下的称号|common_getitem_pu_msg_4^以下的道具已经直接发放到库存|common_getitem_pu_msg_5^以下的道具已经以礼物形式发放|common_getitem_pu_msg_6^领取了以下的卡片|common_getitem_pu_msg_7^以下的卡片已经以礼物形式发放|common_getitem_pu_msg_8^获得了以下的卡片|common_getitem_pu_msg_99^获得了以下的报酬|common_getitem_pu_item_warning_0^超出持有上限的部分已被丢弃|common_getitem_pu_warning_0^获得的道具可以从礼物中领取|common_getitem_pu_warning_1^道具将直接发放|common_getitem_pu_warning_2^服装将直接发放|common_getitem_pu_warning_3^已经以礼物形式发放|common_getitem_pu_warning_4^已直接发放|common_getitem_pu_warning_5^卡片已直接发放|common_costume_icon_possesion^<size=14>×</size>{0}|common_defalut_p_call_text^{0}P|common_costume_exchange_confirm_pu_title^服装交换确认|common_costume_exchange_confirm_pu_msg^将要交换下面的服装。
@@ -7278,13 +7278,13 @@ BOT粉丝数也会直接增加100人|tutorial_info161_04_title^「他のチー�
 要从最开始重新游玩LIVE吗？
 ※将不会消耗体力、LIVE券、资金等
 ※如果运行不稳定，建议使用2D模式进行游玩|title_live_restart_02_b^ライブを再開せず、劇場へ移動します
-ここでライブを再開しなかった場合、あとからライブやセットリストを再開することはできません
+ここでライブを再開しなかった場合、あとからライブを再開することはできません
 (消費した元気やライブチケット、マニーなども回復されません)
 
 本当によろしいですか？|title_live_restart_04_1_2_600^恢复LIVE失败
 将前往剧场|title_live_restart_05_1_2_600^データが24時間以内のものでないため
 ライブに復帰できませんでした
-イベントのセットリストを破棄して劇場へ移動します|title_job_restart_04_1_2_600^恢复工作失败
+劇場へ移動します|title_job_restart_04_1_2_600^恢复工作失败
 将前往剧场|title_job_restart_05_a^工作恢复出错|title_job_restart_05_b^由于超出期限，恢复工作失败
 将前往剧场|title_job_restart_10_a^恢复工作出错|title_job_restart_10_b^未在本设备上找到中断的数据，因此无法恢复工作
 若在账号继承前的设备等中断了工作，请在该设备恢复工作并完成后再登录
@@ -7297,7 +7297,7 @@ BOT粉丝数也会直接增加100人|tutorial_info161_04_title^「他のチー�
 标题界面|title_live_restart_07^游戏在LIVE途中被关闭
 要从中途恢复LIVE吗？
 ※将不会消耗体力、LIVE券、资金等|title_live_restart_08^ライブを再開せず、劇場へ移動します
-ここでライブを再開しなかった場合、あとからライブやセットリストを再開することはできません
+ここでライブを再開しなかった場合、あとからライブを再開することはできません
 (消費した元気やライブチケット、マニーなども回復されません)
 
 本当によろしいですか？|title_termsofservice_pu_msg01_1^使用条款已更新，
@@ -8136,9 +8136,7 @@ ALLSTARS|live_unit_slt_rcm_pop_mode_msg_0^恢复默认状态|live_unit_slt_rcm_p
 跟随节拍进行点击|live_timing_adjust_02^跳过|live_timing_adjust_03^开始|live_timing_adjust_10^调整确认|live_timing_adjust_11^要重新调整吗？|live_timing_adjust_12^<color=#FF0098>之后也可以进行调整</color>|live_timing_adjust_20^延迟调整结果|live_timing_adjust_21^<color=#FF0098>{0}</color>|live_timing_adjust_22^音符的判定延迟如下
 可以在「测试游玩」中确认当前延迟|live_timing_adjust_23^测试游玩|live_timing_adjust_24^重置为0|live_timing_adjust_25^重新调整|live_timing_adjust_26^应用|live_timing_adjust_30^确认|live_timing_adjust_31^要放弃延迟调整吗？
 <color=#FF0098>点击取消后需要重新开始延迟调整</color>|live_timing_adjust_40^确认|live_timing_adjust_41^将应用变更并结束延迟调整
-<color=#FF0098>点击取消后需要重新开始延迟调整</color>|live_play_popup_btn_00^继续|live_play_popup_btn_01^放弃|live_play_popup_btn_02^切换为2D继续|live_play_popup_msg_00^本当にやめますか？
-イベントを進行していた場合、進行中のセットリストが破棄されます
-ライブ中断後24時間経過時も同様になりますのでご注意ください|live_play_popup_msg_00_mv^确定要放弃吗？|live_play_popup_msg_01^存在中断的数据。要恢复吗？
+<color=#FF0098>点击取消后需要重新开始延迟调整</color>|live_play_popup_btn_00^继续|live_play_popup_btn_01^放弃|live_play_popup_btn_02^切换为2D继续|live_play_popup_msg_00^本当にやめますか？|live_play_popup_msg_00_mv^确定要放弃吗？|live_play_popup_msg_01^存在中断的数据。要恢复吗？
 帧数不稳定时，推荐切换为2D进行游玩|live_play_popup_title_00^暂停|live_play_popup_msg_10^要使用{0}个百万宝石回复全部生命值吗？|live_play_popup_msg_11^百万宝石不足
 要在商店购买吗？|live_play_popup_msg_12^百万宝石不足
 要在商店购买吗？
@@ -18085,4 +18083,8 @@ X-STREAMパス共通衣装引換券を利用することで、衣装を入手で
 　各商品の「詳細/購入」ボタンよりご確認ください。|seasonpass_reward_pu_title_00_season_16^X-STREAM VOL.2パス|seasonpass_reward2_pu_msg_02_season_16^<color=#E6F078>X-STREAM VOL.2チケット</color>を使用すると解放できます|seasonpass_reward_pu_label_00_season_16^<size=14>X-STREAM VOL.2 pt</size>|seasonpass_reward_pu_point_exchange_error_msg_00_season_16^X-STREAM VOL.2ポイントは最大値まで獲得しています|seasonpass_point_exchange_pu_title_00_season_16^X-STREAM VOL.2ポイント交換|seasonpass_point_exchange_pu_msg_00_season_16^有償ミリオンジュエル<color=#FF0098FF>{0}</color>個を使用して
 X-STREAM VOL.2ポイント<color=#FF0098FF>{1}</color>ポイントと交換します
 交換回数を選択してください|seasonpass_point_exchange_pu_warning_00_season_16^<size=17>X-STREAM VOL.2ポイントは、{0}/{1:00}/{2:00} {3:00}:{4:00}まで交換できます</size>|seasonpass_point_exchange_pu_warning_01_season_16^<size=17>交換できるX-STREAM VOL.2ポイントは、{0}ポイントまでです</size>|seasonpass_point_exchange_pu_warning_02_season_16^<size=17>X-STREAM VOL.2ポイントは、2027/3/16にリセットされます</size>|seasonpass_point_exchange_pu_label_00_season_16^現在のポイント|seasonpass_point_exchange_pu_label_01_season_16^交換後のポイント|seasonpass_point_exchange_check_pu_title_00_season_16^<size=30>X-STREAM VOL.2ポイント交換</size>|seasonpass_point_exchange_check_pu_msg_00_season_16^有償ミリオンジュエル{0}個を使用して
-X-STREAM VOL.2ポイントを交換しますか？|seasonpass_point_exchange_check_pu_label_00_season_16^X-STREAM VOL.2ポイント|seasonpass_point_exchange_result_pu_msg_00_season_16^X-STREAM VOL.2ポイントを交換しました|seasonpass_point_exchange_result_pu_label_00_season_16^X-STREAM VOL.2ポイント|seasonpass_point_achievement_pu_title_00_season_16^X-STREAM VOL.2パス達成|seasonpass_point_achievement_pu_msg_00_season_16^X-STREAM VOL.2パスの達成報酬がプレゼントに送られました|seasonpass_premium_release_pu_warn_season_16^メールは2026/12/01から一定期間ごとに届きます|seasonpass_premium_release_complete_pu_warn_season_16^メールは2026/12/01から一定期間ごとに届きます|seasonpass_season_select_logo_season_16^X-STREAM VOL.2
+X-STREAM VOL.2ポイントを交換しますか？|seasonpass_point_exchange_check_pu_label_00_season_16^X-STREAM VOL.2ポイント|seasonpass_point_exchange_result_pu_msg_00_season_16^X-STREAM VOL.2ポイントを交換しました|seasonpass_point_exchange_result_pu_label_00_season_16^X-STREAM VOL.2ポイント|seasonpass_point_achievement_pu_title_00_season_16^X-STREAM VOL.2パス達成|seasonpass_point_achievement_pu_msg_00_season_16^X-STREAM VOL.2パスの達成報酬がプレゼントに送られました|seasonpass_premium_release_pu_warn_season_16^メールは2026/12/01から一定期間ごとに届きます|seasonpass_premium_release_complete_pu_warn_season_16^メールは2026/12/01から一定期間ごとに届きます|seasonpass_season_select_logo_season_16^X-STREAM VOL.2|navi_shop_13_ex_detail_30061_00^アレキサンドライトセット・Sには
+プラチナガシャ10回チケット1枚に
+アレキサンドライト・Sが3個含まれます|navi_shop_13_ex_detail_30061_01^アレキサンドライト・Sを付けた際のイメージです|navi_shop_13_ex_detail_30062_00^アレキサンドライトセット・Lには
+プラチナガシャ10回チケット1枚に
+アレキサンドライト・Lが3個含まれます|navi_shop_13_ex_detail_30062_01^アレキサンドライト・Lを付けた際のイメージです

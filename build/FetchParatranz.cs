@@ -2,6 +2,7 @@
 using System.Globalization;
 using System.IO.Compression;
 using System.Text;
+using System.Text.Json.Nodes;
 using CsvHelper;
 using CsvHelper.Configuration;
 
@@ -15,6 +16,27 @@ var token = args[0];
 var outputDir = args[1];
 var client = new HttpClient { BaseAddress = new Uri("https://paratranz.cn/api/") };
 client.DefaultRequestHeaders.Add("Authorization", $"Bearer {token}");
+
+// 先让 ParaTranz 重新导出，拿到的才是现在的译文；没有权限（只有管理员能导出）或导出失败时用最近一次导出
+using (var trigger = await client.PostAsync("projects/18245/artifacts", null))
+{
+    if (trigger.IsSuccessStatusCode)
+    {
+        var jobId = (int)JsonNode.Parse(await trigger.Content.ReadAsStringAsync())!["id"]!;
+        var status = 0;
+        for (var waited = 0; status == 0 && waited < 600; waited += 5)
+        {
+            await Task.Delay(TimeSpan.FromSeconds(5));
+            status = (int)JsonNode.Parse(await client.GetStringAsync($"projects/18245/jobs/{jobId}"))!["status"]!;
+        }
+
+        Console.WriteLine(status == 1 ? $"Export {jobId} finished" : $"Export {jobId} not finished (status {status}), using the latest export");
+    }
+    else
+    {
+        Console.WriteLine($"Export not started (HTTP {(int)trigger.StatusCode}), using the latest export");
+    }
+}
 
 using var zip = await ZipArchive.CreateAsync(
     await client.GetStreamAsync("projects/18245/artifacts/download"),

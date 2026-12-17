@@ -19,14 +19,22 @@ if [ -z "$changed" ]; then
     exit 0
 fi
 
-export AWS_ACCESS_KEY_ID="$R2_ACCESS_KEY_ID" AWS_SECRET_ACCESS_KEY="$R2_SECRET_ACCESS_KEY" AWS_DEFAULT_REGION=auto
+# 有变化的文件放进一个目录，一次并行上传（一个文件起一次 aws 要一秒左右，几百个文件就是几分钟）；
+# 对象名还是文件名本身，和以前逐个上传一样
+upload=/tmp/upload
+rm -rf "$upload"
+mkdir -p "$upload"
 count=0
 for file in $changed; do
     if [ -f "$file" ]; then
-        aws s3 cp "$file" "s3://$R2_BUCKET_NAME/" --endpoint-url "$R2_ENDPOINT_URL" --only-show-errors
+        cp "$file" "$upload/"
         count=$((count + 1))
     fi
 done
+if [ "$count" -gt 0 ]; then
+    AWS_ACCESS_KEY_ID="$R2_ACCESS_KEY_ID" AWS_SECRET_ACCESS_KEY="$R2_SECRET_ACCESS_KEY" AWS_DEFAULT_REGION=auto \
+        aws s3 cp "$upload" "s3://$R2_BUCKET_NAME/" --recursive --endpoint-url "$R2_ENDPOINT_URL" --only-show-errors
+fi
 echo "Uploaded $count changed files to R2"
 
 git add gtx/

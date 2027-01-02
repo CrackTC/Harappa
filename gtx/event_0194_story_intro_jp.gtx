@@ -1,23 +1,23 @@
 event_0194_story_intro_1000_102mis^要凑上彼此的休息日也不容易……
 不过，唔——该怎么办呢~。|event_0194_story_intro_1001_p^青羽小姐，辛苦了。
-难道说，你在考虑休假的安排吗？|event_0194_story_intro_1002_102mis^あ、{$P$}さん！
-はい、久しぶりに地元の友達に会いたいなぁって。|event_0194_story_intro_1003_102mis^社会人になって、会う機会も少なくなりましたから。
-{$P$}さんは、どうですか？|event_0194_story_intro_1004_p^たまに連絡は取りますけど……。そういえば最近、
-仕事関係の人としか会ってないような……？|event_0194_story_intro_1005_102mis^仕事関係……あ、そういえば社長さんが、
-{$P$}さんをお呼びでしたよ！|event_0194_story_intro_1006_p^本当ですか？　なら、すぐに向かわないとですね。
-さっそく行ってみます！|event_0194_story_intro_1007_p^お疲れ様です！　……あれ、音無さんだけですか？
-廊下で社長の声が聞こえた気がしたんですが。|event_0194_story_intro_1008_101kot^辛苦了，{$P$}先生。
-嗯，社长也在哦？  呵呵♪|event_0194_story_intro_1009_president^おお、待っていたよ君。私はここだ。
-実際には時速300キロで移動中だがね！|event_0194_story_intro_1010_p^电脑里传来社长的声音……？
-啊，原来是这么回事啊。|event_0194_story_intro_1011_101kot^はい、リモートミーティングです。
-通話画面は、こっちのモニターで。|event_0194_story_intro_1012_president^いやはや、ハイテク技術は日進月歩というか、
-旅先からでも君達と会議ができるとはね！|event_0194_story_intro_1013_p^通話の画質、すごいですね。普段と1ミリも変わりなく
-見えますよ！　……ところで、今回はどのような？|event_0194_story_intro_1014_president^嗯。其实……。|event_0194_story_intro_1015_president^いよいよこの夏より、私が密かに温めてきた、
-新プロジェクトを始めようと思う！|event_0194_story_intro_1016_p^诶，新项目吗！？|event_0194_story_intro_1017_101kot^{$P$}さん、詳しい話を
-お聞きになりますか？　それとも簡単に？|event_0194_story_intro_1018^详细说！|event_0194_story_intro_1019^简单说！|event_0194_story_intro_2000_p^当然，请详细说明！|event_0194_story_intro_2001_president^はっはっは。では私が直接話すとしよう！
-少し長くなるが、よく聞いてくれたまえ。|event_0194_story_intro_2002_president^君とアイドル諸君の活躍により、劇場公演はいつも満員
-御礼、遠方から足を運んでくれるファンも多くなった。|event_0194_story_intro_2003_president^しかし、劇場に行きたい、アイドル諸君に会いたいと
-思っていても、実際には難しいファンも多い。|event_0194_story_intro_2004_president^そこでだ！　人と人との距離、直接会うことの意義が
+难道说，你在考虑休假的安排吗？|event_0194_story_intro_1002_102mis^啊，{$P$}先生！
+是的，因为想见见好久不见的老家朋友。|event_0194_story_intro_1003_102mis^工作之后见面的机会也变少了。
+{$P$}先生，怎么样呢？|event_0194_story_intro_1004_p^会偶尔联系一下……。说起来，最近
+好像只有和工作相关的人见面呢……？|event_0194_story_intro_1005_102mis^工作关系……啊，说起来，社长
+有在找{$P$}先生哦！|event_0194_story_intro_1006_p^真的吗？  那我马上过去。
+这就去看看！|event_0194_story_intro_1007_p^辛苦了！  ……咦，只有音无小姐吗？
+我刚才好像听到走廊里有社长的声音。|event_0194_story_intro_1008_101kot^辛苦了，{$P$}先生。
+嗯，社长也在哦？  呵呵♪|event_0194_story_intro_1009_president^哦，我正等着你呢。我在这儿。
+其实我正以时速300公里移动中呢！|event_0194_story_intro_1010_p^电脑里传来社长的声音……？
+啊，原来是这么回事啊。|event_0194_story_intro_1011_101kot^是的，是远程会议。
+通话画面是在这边的显示器上。|event_0194_story_intro_1012_president^哎呀，高科技真是日新月异啊，
+即使在旅行中也能和你们开会呢！|event_0194_story_intro_1013_p^通话画质好厉害啊。看上去和平时
+一模一样呢！  ……话说回来，这次是有什么事？|event_0194_story_intro_1014_president^嗯。其实……。|event_0194_story_intro_1015_president^从这个夏天开始，我打算启动一个
+我一直在暗中筹备的新项目！|event_0194_story_intro_1016_p^诶，新项目吗！？|event_0194_story_intro_1017_101kot^{$P$}先生，你要
+听详细说明？  还是说简单一点？|event_0194_story_intro_1018^详细说！|event_0194_story_intro_1019^简单说！|event_0194_story_intro_2000_p^当然，请详细说明！|event_0194_story_intro_2001_president^哈哈哈。那就由我亲自来说吧！
+虽然会有点长，你好好听着。|event_0194_story_intro_2002_president^多亏你和偶像们的活跃，剧场公演总是
+场场满座，远道而来的粉丝也越来越多了。|event_0194_story_intro_2003_president^可是，即便想去剧场，想要见到
+偶像们，实际上却难以做到的粉丝还有很多。|event_0194_story_intro_2004_president^そこでだ！　人と人との距離、直接会うことの意義が
 問われる、こんな時代だからこそ！|event_0194_story_intro_2005_president^これより我が765プロは、
 全国ツアーに打って出ようと思う！|event_0194_story_intro_2006_president^首先，把52位偶像分成四支队伍……|event_0194_story_intro_2007_president^3か月ずつ順番に、チームが担当するエリアでの
 公演を開催するのだよ！|event_0194_story_intro_2008_president^たとえるなら、ゆっくり流れゆく季節が徐々に広がり、
